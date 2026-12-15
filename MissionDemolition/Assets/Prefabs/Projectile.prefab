@@ -13,9 +13,10 @@ GameObject:
   - component: {fileID: 5872348706198051862}
   - component: {fileID: 5872348706198051861}
   - component: {fileID: 5872348706198051860}
+  - component: {fileID: 970779855778891315}
   m_Layer: 0
   m_Name: Projectile
-  m_TagString: Untagged
+  m_TagString: Projectile
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -92,7 +93,7 @@ SphereCollider:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 5872348706198051867}
-  m_Material: {fileID: 0}
+  m_Material: {fileID: 13400000, guid: 2332422469d914cbd88149c4beb05ff7, type: 2}
   m_IsTrigger: 0
   m_Enabled: 1
   serializedVersion: 2
@@ -112,5 +113,18 @@ Rigidbody:
   m_UseGravity: 1
   m_IsKinematic: 0
   m_Interpolate: 0
-  m_Constraints: 0
+  m_Constraints: 120
   m_CollisionDetection: 0
+--- !u!114 &970779855778891315
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5872348706198051867}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 113efe237cbb44396897e0178cb07a26, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _awake: 1
