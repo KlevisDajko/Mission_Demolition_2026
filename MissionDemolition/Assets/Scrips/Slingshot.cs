@@ -10,6 +10,10 @@ public class Slingshot : MonoBehaviour
 
     public GameObject projLinePrefab;
 
+    public LineRenderer rubberBand;
+    public Transform leftBandPoint;
+    public Transform rightBandPoint;    
+
     [Header("Dynamic")]
     public GameObject launchPoint;
     public Vector3 launchPos;
@@ -86,4 +90,22 @@ projectile = null;
 MissionDemolition.SHOT_FIRED();
         }
     }
+
+    void LateUpdate()
+{
+    Vector3 middlePoint =
+        (leftBandPoint.position + rightBandPoint.position) / 2f;
+
+    // Follow the projectile while aiming
+    if (aimingMode && projectile != null)
+    {
+        middlePoint = projectile.transform.position;
+    }
+
+    // Reference: https://docs.unity3d.com/2021.3/Documentation/ScriptReference/LineRenderer.SetPosition.html
+    rubberBand.SetPosition(0, leftBandPoint.position);
+    rubberBand.SetPosition(1, middlePoint);
+    rubberBand.SetPosition(2, rightBandPoint.position);
+}
+
 }

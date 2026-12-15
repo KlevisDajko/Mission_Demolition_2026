@@ -2,6 +2,7 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.UI;
+using UnityEngine.SceneManagement;
 
 public enum GameMode {
     idle,
@@ -15,6 +16,10 @@ public class MissionDemolition : MonoBehaviour {
     [Header("Inscribed")]
     public Text uitLevel;
     public Text uitShots;
+
+    public GameObject gameOverPanel;
+
+    public GameObject slingshot;
     public Vector3 castlePos;
     public GameObject[] castles;
 
@@ -82,14 +87,24 @@ public class MissionDemolition : MonoBehaviour {
         }
     }
 
-    void NextLevel() {
-        level++;
-        if (level == levelMax) {
-            level = 0;
-            shotsTaken = 0;
-        }
-        StartLevel();
+      void NextLevel()
+{
+    level++;
+
+    if (level == levelMax)
+    {
+        level = levelMax - 1;
+        mode = GameMode.idle;
+
+        // Reference: https://docs.unity3d.com/2021.3/Documentation/ScriptReference/GameObject.SetActive.html
+        slingshot.SetActive(false);
+        gameOverPanel.SetActive(true);
+
+        return;
     }
+
+    StartLevel();
+}
 
     static public void SHOT_FIRED() {
         S.shotsTaken++;
@@ -98,4 +113,12 @@ public class MissionDemolition : MonoBehaviour {
     static public GameObject GET_CASTLE() {
         return S.castle;
     }
+
+    public void PlayAgain()
+{
+    // Reload the current scene
+    // Reference: https://docs.unity3d.com/2021.3/Documentation/ScriptReference/SceneManagement.SceneManager.LoadScene.html
+    SceneManager.LoadScene(SceneManager.GetActiveScene().name);
+}
+
 }
