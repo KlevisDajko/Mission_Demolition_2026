@@ -200,6 +200,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3081302750107213491, guid: c8d406bffcb7944e58a13a5deb7f59c4, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: e80fc8b01b95749df9ad61d5b5c3daa2, type: 2}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: c8d406bffcb7944e58a13a5deb7f59c4, type: 3}
 --- !u!4 &574793858741404292 stripped
@@ -262,6 +266,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3081302750107213491, guid: 685d5e1f8993144078182dd6bdd164b9, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: e80fc8b01b95749df9ad61d5b5c3daa2, type: 2}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 685d5e1f8993144078182dd6bdd164b9, type: 3}
 --- !u!4 &574793858330361938 stripped
@@ -324,6 +332,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3081302750107213491, guid: 685d5e1f8993144078182dd6bdd164b9, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: e80fc8b01b95749df9ad61d5b5c3daa2, type: 2}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 685d5e1f8993144078182dd6bdd164b9, type: 3}
 --- !u!4 &574793859355906518 stripped

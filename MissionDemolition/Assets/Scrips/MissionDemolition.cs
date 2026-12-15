@@ -19,6 +19,8 @@ public class MissionDemolition : MonoBehaviour {
 
     public GameObject gameOverPanel;
 
+    public GameObject levelCompleteText;
+
     public GameObject slingshot;
     public Vector3 castlePos;
     public GameObject[] castles;
@@ -79,6 +81,8 @@ public class MissionDemolition : MonoBehaviour {
             // Change mode to stop checking for level end
             mode = GameMode.levelEnd;
 
+            levelCompleteText.SetActive(true);
+
             // Zoom out to show both
             FollowCam.SWITCH_VIEW(FollowCam.eView.both);
 
@@ -89,6 +93,12 @@ public class MissionDemolition : MonoBehaviour {
 
       void NextLevel()
 {
+
+    // Show the level completed message
+    // Reference: https://docs.unity3d.com/2021.3/Documentation/ScriptReference/GameObject.SetActive.html
+
+    levelCompleteText.SetActive(false);
+
     level++;
 
     if (level == levelMax)
